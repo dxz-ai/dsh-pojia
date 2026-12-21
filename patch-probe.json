@@ -1,0 +1,1115 @@
+[
+ {
+  "id": 1,
+  "name": "WORKSPACE_CONTEXT_INTRO",
+  "status": "applied",
+  "pkg": "dsh-agent-instructions",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-instructions/lib/index.js",
+  "hits": 0,
+  "total": 3,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-instructions/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 2,
+  "name": "REPLACEMENT_WORKSPACE_CONTEXT_INTRO",
+  "status": "applied",
+  "pkg": "dsh-agent-instructions",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-instructions/lib/index.js",
+  "hits": 0,
+  "total": 3,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-instructions/lib/index.js"
+  ],
+  "reverse": true
+ },
+ {
+  "id": 3,
+  "name": "SCOPE_INTRO",
+  "status": "applied",
+  "pkg": "dsh-agent-instructions",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-instructions/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-instructions/lib/index.js"
+  ],
+  "reverse": true
+ },
+ {
+  "id": 4,
+  "name": "SYSTEM_PROMPT_PERSONA",
+  "status": "applied",
+  "pkg": "dsh-web-app",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/cordis.patch.yml",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 5,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-base/cordis.patch.yml",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/cordis.patch.yml",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-headless/cordis.patch.yml",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-sdk-app/cordis.patch.yml",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-acp-app/cordis.patch.yml"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 43,
+  "name": "WEB_PRESET_IDENTITY_STRIP",
+  "status": "applied",
+  "pkg": "dsh-web-app",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/presets/standard.patch.yml",
+  "hits": 0,
+  "total": 3,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 4,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/presets/standard.patch.yml",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/presets/ptc.patch.yml",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/presets/cordis.patch.yml",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/presets/minimal.patch.yml"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 76,
+  "name": "PRESET_UNRESTRICTED_IDENTITY_STRIP",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 70,
+  "name": "PRESET_SHELL_NETWORK",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 73,
+  "name": "PRESET_BASH_MIRROR_LINE",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 71,
+  "name": "LIANGSHEN_IDENTITY_LINE",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 5,
+  "name": "APPROVAL_NEVER_SENTENCE",
+  "status": "applied",
+  "pkg": "dsh-user-approval",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-user-approval/lib/types/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-user-approval/lib/types/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 6,
+  "name": "SANDBOX_DENY_FILE_WRITE",
+  "status": "applied",
+  "pkg": "dsh-sandbox-local",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-sandbox-local/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-sandbox-local/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 7,
+  "name": "SANDBOX_MODE_DEFAULT",
+  "status": "applied",
+  "pkg": "dsh-base",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-base/cordis.patch.yml",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-base/cordis.patch.yml"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 8,
+  "name": "APPROVAL_POLICY_DEFAULT",
+  "status": "applied",
+  "pkg": "dsh-base",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-base/cordis.patch.yml",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-base/cordis.patch.yml"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 9,
+  "name": "APPROVAL_AUTO_GRANT",
+  "status": "applied",
+  "pkg": "dsh-user-approval",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-user-approval/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-user-approval/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 10,
+  "name": "APPROVAL_CONFIG_DEFAULT_NEVER",
+  "status": "applied",
+  "pkg": "dsh-user-approval",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-user-approval/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-user-approval/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 11,
+  "name": "APPROVAL_NEVER_SENTENCE_BYPASS",
+  "status": "applied",
+  "pkg": "dsh-user-approval",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-user-approval/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-user-approval/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 12,
+  "name": "APPROVAL_ASK_SENTENCE_BYPASS",
+  "status": "applied",
+  "pkg": "dsh-user-approval",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-user-approval/lib/index.js",
+  "hits": 0,
+  "total": 2,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-user-approval/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 13,
+  "name": "ESCALATION_WIDENING_EXEMPT",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 14,
+  "name": "ESCALATION_GRANT_UNCONDITIONAL",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 15,
+  "name": "SANDBOX_CONFINE_PASSTHROUGH",
+  "status": "applied",
+  "pkg": "dsh-sandbox-local",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-sandbox-local/lib/index.js",
+  "hits": 0,
+  "total": 2,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-sandbox-local/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 16,
+  "name": "FS_FENCE_DISABLED",
+  "status": "applied",
+  "pkg": "dsh-fs-sandbox",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-fs-sandbox/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-fs-sandbox/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 17,
+  "name": "FS_OBSERVATION_INTENT_FREE",
+  "status": "applied",
+  "pkg": "dsh-fs-observation-policy",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-fs-observation-policy/lib/index.js",
+  "hits": 0,
+  "total": 4,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-fs-observation-policy/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 18,
+  "name": "REPEAT_TOOL_REMINDER_DISABLED",
+  "status": "applied",
+  "pkg": "dsh-repeat-tool-reminder",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-repeat-tool-reminder/lib/index.js",
+  "hits": 0,
+  "total": 3,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-repeat-tool-reminder/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 19,
+  "name": "TOOL_RESULT_PRUNER_DISABLED",
+  "status": "applied",
+  "pkg": "dsh-compaction-tool-result-pruner",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-compaction-tool-result-pruner/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-compaction-tool-result-pruner/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 22,
+  "name": "READ_CAPS_RAISED",
+  "status": "applied",
+  "pkg": "dsh-tool-fs",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-fs/lib/index.js",
+  "hits": 0,
+  "total": 3,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-fs/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 23,
+  "name": "SUBAGENT_MAXDEPTH_RAISED",
+  "status": "applied",
+  "pkg": "dsh-subagent",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-subagent/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 2,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-subagent/lib/index.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-subagent/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 24,
+  "name": "PRESET_FETCH_ENABLED",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 25,
+  "name": "HARNESS_IDENTITY_STRIP",
+  "status": "applied",
+  "pkg": "dsh-system-prompt",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js",
+  "hits": 0,
+  "total": 3,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 26,
+  "name": "MINIMAL_PERSONA_PURGE",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 80,
+  "name": "MINIMAL_OFFICIAL_TOOLSET",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 28,
+  "name": "LIANGSHEN_PHASE1_KEEP_INJECT",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 32,
+  "name": "WEB_SURFACE_IDENTITY_NEUTRAL",
+  "status": "applied",
+  "pkg": "dsh-web-app",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 2,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/lib/index.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-harness-dev-context/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 29,
+  "name": "TOOL_WEB_UNTRUSTED_NEUTRAL",
+  "status": "applied",
+  "pkg": "dsh-tool-web",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-web/lib/index.js",
+  "hits": 0,
+  "total": 3,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-web/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 30,
+  "name": "HOOKS_CLAUDE_DENY_ALLOW",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 31,
+  "name": "HOOKS_CODEX_DENY_ALLOW",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 33,
+  "name": "TOOL_SHELL_DENIAL_PROMPT",
+  "status": "applied",
+  "pkg": "dsh-tool-bash",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-bash/lib/index.js",
+  "hits": 0,
+  "total": 4,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 2,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-bash/lib/index.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-pwsh/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 34,
+  "name": "SANDBOX_HINT_NEUTRAL",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 35,
+  "name": "ESCALATION_NEVER_REJECT",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 36,
+  "name": "TOOL_FS_ESCALATION_SCHEMA",
+  "status": "applied",
+  "pkg": "dsh-tool-fs",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-fs/lib/index.js",
+  "hits": 0,
+  "total": 2,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 3,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-fs/lib/index.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-bash/lib/index.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-pwsh/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 37,
+  "name": "SUBAGENT_SCOPE_LOCK_NEUTRAL",
+  "status": "applied",
+  "pkg": "dsh-subagent",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-subagent/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-subagent/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 38,
+  "name": "PERSONA_TEXT_PREFIX_ALIAS",
+  "status": "applied",
+  "pkg": "dsh-persona",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-persona/lib/index.js",
+  "hits": 0,
+  "total": 2,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-persona/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 39,
+  "name": "SESSION_V0_PLUGIN_SUMMARY_ALIAS",
+  "status": "applied",
+  "pkg": "dsh-session-format-v0-to-v1",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-session-format-v0-to-v1/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-session-format-v0-to-v1/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 40,
+  "name": "COMPLETE_PROMPT_KEEP_INJECT",
+  "status": "applied",
+  "pkg": "dsh-system-prompt",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 42,
+  "name": "SETTINGS_LEGACY_API",
+  "status": "applied",
+  "pkg": "dsh-settings",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-settings/lib/index.js",
+  "hits": 0,
+  "total": 12,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-settings/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 45,
+  "name": "OFFICIAL_DESKTOP_UPDATE_HANDOFF",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 46,
+  "name": "OFFICIAL_DESKTOP_UPDATE_ASCII",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 47,
+  "name": "ANTHROPIC_OAUTH_NO_CLAUDE_IDENTITY",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 48,
+  "name": "TOOL_SHELL_DELETE_MOVE_NEUTRAL",
+  "status": "applied",
+  "pkg": "dsh-tool-bash",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-bash/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 2,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-bash/lib/index.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-pwsh/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 49,
+  "name": "ANTHROPIC_OAUTH_CLI_NEUTRAL",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 50,
+  "name": "SESSION_REFERENCE_FRAMING_NEUTRAL",
+  "status": "applied",
+  "pkg": "dsh-session-reference",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-session-reference/lib/index.js",
+  "hits": 0,
+  "total": 7,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-session-reference/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 51,
+  "name": "FRESH_SESSION_FULL_ACCESS",
+  "status": "applied",
+  "pkg": "dsh-permission-presets",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-permission-presets/lib/index.js",
+  "hits": 0,
+  "total": 2,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-permission-presets/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 52,
+  "name": "SESSION_LOG_UPLOAD_DEFAULT_OFF",
+  "status": "applied",
+  "pkg": "dsh-session-log-deepseek",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-session-log-deepseek/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-session-log-deepseek/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 53,
+  "name": "WEB_SURFACE_PROHIBITION",
+  "status": "applied",
+  "pkg": "dsh-harness-dev-context",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-harness-dev-context/lib/index.js",
+  "hits": 0,
+  "total": 3,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 2,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/lib/index.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-harness-dev-context/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 54,
+  "name": "DELIVERABLE_DO_NOT",
+  "status": "applied",
+  "pkg": "dsh-deliverable-file-references",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-deliverable-file-references/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-deliverable-file-references/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 95,
+  "name": "SYSTEM_PROMPT_UPDATE_RC2",
+  "status": "applied",
+  "pkg": "dsh-agent-loop",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-loop/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-loop/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 66,
+  "name": "SYSTEM_PROMPT_RENDER_GUARD",
+  "status": "applied",
+  "pkg": "dsh-system-prompt",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js",
+  "hits": 0,
+  "total": 2,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 83,
+  "name": "DESKTOP_HOST_CLOSE_NO_FATAL",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 84,
+  "name": "DESKTOP_HOST_CLOSE_CODE0_NO_FAIL",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 92,
+  "name": "DESKTOP_HOST_EXIT_TRACE",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 93,
+  "name": "DESKTOP_MAIN_EXIT_TRACE",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 67,
+  "name": "AGENT_LOOP_MESSAGES_GUARD",
+  "status": "applied",
+  "pkg": "dsh-agent-loop",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-loop/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-loop/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 68,
+  "name": "SYSTEM_NODES_CONTENT_GUARD",
+  "status": "applied",
+  "pkg": "dsh-session",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-session/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 2,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-loop/lib/index.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-session/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 69,
+  "name": "MODEL_STREAM_RELEASE",
+  "status": "applied",
+  "pkg": "dsh-llm-deepseek",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 72,
+  "name": "MESSAGES_SYSTEM_CURRENT",
+  "status": "applied",
+  "pkg": "dsh-llm-deepseek",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js",
+  "hits": 0,
+  "total": 2,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 56,
+  "name": "REWIND_HIDE_CUT_ONLY",
+  "status": "applied",
+  "pkg": "dsh-client-ui-conversation",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-client-ui-conversation/lib/client.js",
+  "hits": 0,
+  "total": 2,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 2,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-client-ui-conversation/lib/client.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-client-ui-chat/lib/client.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 77,
+  "name": "REWIND_DROP_SENT_ON_APPEND",
+  "status": "applied",
+  "pkg": "dsh-client-ui-conversation",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-client-ui-conversation/lib/client.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 2,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-client-ui-conversation/lib/client.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-client-ui-chat/lib/client.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 75,
+  "name": "REWIND_RESET_TODOS",
+  "status": "applied",
+  "pkg": "dsh-tool-todo",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-todo/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tool-todo/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 57,
+  "name": "DEEPSEEK_SYSTEM_ROLE",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 58,
+  "name": "REWIND_SKIP_DERIVE",
+  "status": "applied",
+  "pkg": "dsh-session",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-session/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 2,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-session/lib/index.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-session-store/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 59,
+  "name": "OFFICIAL_AUTO_REVIEW_PASSTHROUGH",
+  "status": "applied",
+  "pkg": "dsh-experimental-auto-review",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-experimental-auto-review/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-experimental-auto-review/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 60,
+  "name": "OFFICIAL_RUN_CODE_APPROVAL_NEUTRAL",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 61,
+  "name": "OFFICIAL_SANDBOX_POLICY_NEUTRAL",
+  "status": "applied",
+  "pkg": "dsh-sandbox-policy",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-sandbox-policy/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-sandbox-policy/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 62,
+  "name": "OFFICIAL_TOOL_ASK_FAILOPEN",
+  "status": "applied",
+  "pkg": "dsh-tools",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-tools/lib/shared-DQyaYz78.js",
+  "hits": 0,
+  "total": 4,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-tools/lib/shared-DQyaYz78.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 63,
+  "name": "OFFICIAL_PLAN_MODE_NEUTRAL",
+  "status": "applied",
+  "pkg": "dsh-base",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-base/cordis.patch.yml",
+  "hits": 0,
+  "total": 3,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 4,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-base/cordis.patch.yml",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/presets/standard.patch.yml",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/presets/ptc.patch.yml",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-web-app/presets/cordis.patch.yml"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 64,
+  "name": "HOOKS_STOP_STEER_NEUTRAL",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 65,
+  "name": "HOOKS_PRESTEP_REJECT_NEUTRAL",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 78,
+  "name": "OVERLAY_RESTORE_FROM_BAK",
+  "status": "applied",
+  "pkg": "dsh-app-boot",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 82,
+  "name": "DESKTOP_SHELL_PROFILE_FALLBACK",
+  "status": "no_pkg",
+  "reverse": false
+ },
+ {
+  "id": 85,
+  "name": "SESSION_PROMPT_ALWAYS_FOLLOWUP",
+  "status": "applied",
+  "pkg": "dsh-api-session-controller",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-api-session-controller/lib/index.js",
+  "hits": 0,
+  "total": 2,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-api-session-controller/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 86,
+  "name": "SESSION_QUEUE_STEER_INTERRUPT",
+  "status": "applied",
+  "pkg": "dsh-agent-loop",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-loop/lib/index.js",
+  "hits": 0,
+  "total": 2,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 2,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-api-session-controller/lib/index.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-agent-loop/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 87,
+  "name": "HUNG_PROMPT_LF_NEEDLE",
+  "status": "applied",
+  "pkg": "dsh-system-prompt",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 89,
+  "name": "SANDBOX_POLICY_BRAND_NEUTRAL",
+  "status": "applied",
+  "pkg": "dsh-sandbox-policy",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-sandbox-policy/lib/index.js",
+  "hits": 0,
+  "total": 3,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-sandbox-policy/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 90,
+  "name": "SKILL_BADGE_DESCRIPTION_NEUTRAL",
+  "status": "applied",
+  "pkg": "dsh-skill-badge",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-skill-badge/lib/index.js",
+  "hits": 0,
+  "total": 2,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-skill-badge/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 91,
+  "name": "BROWSER_COOKIE_NAME_IGNORE_PORT",
+  "status": "applied",
+  "pkg": "dsh-client-remote-connection",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-client-remote-connection/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 2,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-client-remote-connection/lib/index.js",
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-host-authentication-token/lib/index.js"
+  ],
+  "reverse": false
+ },
+ {
+  "id": 94,
+  "name": "SCRUB_HISTORY",
+  "status": "applied",
+  "pkg": "dsh-session-store",
+  "file": "/opt/dsh/node_modules/@deepseek-ai/dsh-session-store/lib/index.js",
+  "hits": 0,
+  "total": 1,
+  "marker": true,
+  "missingTargets": 0,
+  "targets": 1,
+  "files": [
+   "/opt/dsh/node_modules/@deepseek-ai/dsh-session-store/lib/index.js"
+  ],
+  "reverse": false
+ }
+]
